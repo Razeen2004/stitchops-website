@@ -18,7 +18,7 @@ npm run build    # production build in dist/
 The Dockerfile builds the Vite app with Node and serves only the generated site through Nginx. SPA routing, asset caching and a `/healthz` endpoint are included.
 
 1. Create an **App** service and connect your Git repository or upload the source.
-2. If uploading this entire workspace, set **Build Path** to `stitchops-react`. If this folder is the repository/upload root, use `.` instead.
+2. For the full repository, leave **Build Path** at the repository root (`.`). The root Dockerfile builds `stitchops-react` automatically. Deploying just the app folder also works with its own Dockerfile.
 3. Select the **Dockerfile** builder with file path `Dockerfile` (relative to Build Path).
 4. Add your domain with target/container port **80** and deploy. No custom start command or persistent volume is required.
 

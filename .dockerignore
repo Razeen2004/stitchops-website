@@ -1,0 +1,14 @@
+# Only the React application is needed by the root Dockerfile.
+*
+!Dockerfile
+!stitchops-react/
+!stitchops-react/**
+stitchops-react/node_modules
+stitchops-react/dist
+stitchops-react/.git
+stitchops-react/.claude
+stitchops-react/.codex
+stitchops-react/.agents
+stitchops-react/.env
+stitchops-react/.env.*
+stitchops-react/*.log
