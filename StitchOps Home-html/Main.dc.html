@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>StitchOps – Vector art, custom patches and embroidery digitizing</title>
+<link rel="stylesheet" href="./vendor/google-fonts/fonts.css">
+<script src="./vendor/open-from-disk.js" data-key="99c7a499-c669-4f84-9981-62551ee3372b" data-page="Main.dc.html" onerror="if(location.protocol==='file:')document.addEventListener('DOMContentLoaded',function(){document.body.textContent='This page needs the files beside it. Extract the whole .zip file first, then open the page from the extracted folder.'})"></script>
+<script src="./vendor/react.js"></script>
+<script src="./vendor/react-dom.js"></script>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#fff;color:#111112;font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+*{box-sizing:border-box}
+h1,h2,h3,h4{font-family:'Bricolage Grotesque',system-ui,sans-serif;letter-spacing:-0.03em;margin:0;font-weight:600;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;height:52px;padding:0 26px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap;border:0;cursor:pointer;font-family:Inter,system-ui,sans-serif}
+.btn-o{background:#FF5B1F;color:#111112}
+.btn-o:hover{background:#FF7A47}
+.btn-k{background:#111112;color:#fff}
+.btn-k:hover{background:#2b2b2e}
+.btn-g{background:transparent;color:#111112;box-shadow:inset 0 0 0 1.5px #111112}
+.btn-g:hover{background:#111112;color:#fff}
+.pill{display:inline-flex;align-items:center;gap:8px;height:32px;padding:0 14px;border-radius:999px;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;background:#FFE3D6;color:#111112}
+.pill i{width:7px;height:7px;border-radius:50%;background:#FF5B1F;display:block}
+.navlink{color:#111112;text-decoration:none;font-size:15px;font-weight:500}
+.navlink:hover{color:#D4440B}
+.card-link{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;text-decoration:none;color:inherit}
+.acc-btn{display:flex;width:100%;align-items:center;gap:22px;padding:26px 0;background:none;border:0;cursor:pointer;text-align:left;font:inherit;color:inherit}
+.acc-btn:hover .acc-t{color:#D4440B}
+.flink{color:#111112;text-decoration:none;font-size:15px}
+.flink:hover{color:#D4440B}
+@media (max-width:900px){.nav-links{display:none !important}}
+</style>
+</helmet>
+
+<div id="top" style="background:#fff;overflow:hidden">
+
+<!-- NAV -->
+<div style="max-width:1400px;margin:0 auto;padding:22px 40px;display:flex;align-items:center;justify-content:space-between;gap:24px">
+  <a href="#top" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111112">
+    <span style="width:36px;height:36px;border-radius:11px;background:#FF5B1F;display:flex;align-items:center;justify-content:center">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 18 L20 6" stroke="#111112" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="3.2 4.2"></path><circle cx="19" cy="7" r="2.2" fill="#111112"></circle></svg>
+    </span>
+    <span style="font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:700;font-size:23px;letter-spacing:-0.04em">StitchOps</span>
+  </a>
+  <nav class="nav-links" style="display:flex;align-items:center;gap:36px">
+    <a class="navlink" href="#services">Services</a>
+    <a class="navlink" href="#process">Process</a>
+    <a class="navlink" href="#faq">FAQ</a>
+    <a class="navlink" href="About.dc.html">About</a>
+    <a class="navlink" href="Contact.dc.html">Contact</a>
+  </nav>
+  <a class="btn btn-k" href="Contact.dc.html" style="height:46px;padding:0 22px">Get a free quote</a>
+</div>
+
+<!-- HERO -->
+<div style="padding:0 20px">
+<div style="position:relative;max-width:1400px;margin:0 auto;border-radius:36px;background:#F5F3EF;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(520px,100%),1fr));align-items:center;overflow:hidden">
+  <div style="position:absolute;inset:14px;border:1.5px dashed #D6CFC4;border-radius:24px;pointer-events:none"></div>
+  <div style="padding:72px 56px 72px 64px;display:flex;flex-direction:column;gap:28px;position:relative">
+    <span class="pill" style="align-self:flex-start"><i></i>Vector art · Custom patches · Digitizing</span>
+    <h1 style="font-size:clamp(46px,5.8vw,84px);line-height:1;letter-spacing:-0.045em">Your artwork, <span style="color:#FF5B1F">stitched</span> to perfection.</h1>
+    <p style="font-size:19px;line-height:1.55;color:#4A4640;max-width:520px">StitchOps turns your logo or sketch into clean vector art, stitch-ready embroidery files and finished custom patches. Send your idea, we handle every detail.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:14px">
+      <a class="btn btn-o" href="Contact.dc.html">Get a free quote
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+      </a>
+      <a class="btn btn-g" href="#services">See our services</a>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:10px 26px;font-size:14px;color:#4A4640;font-weight:500">
+      <span style="display:flex;align-items:center;gap:8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D4440B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"></path></svg>Free quote</span>
+      <span style="display:flex;align-items:center;gap:8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D4440B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"></path></svg>Proof before production</span>
+      <span style="display:flex;align-items:center;gap:8px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#D4440B" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"></path></svg>Revisions until it's right</span>
+    </div>
+  </div>
+  <div style="padding:40px 48px 40px 8px;position:relative">
+    <svg viewBox="0 0 600 560" width="100%" style="display:block;max-width:640px;margin:0 auto" role="img" aria-label="Illustration of an embroidered round patch, an orange name patch, a vector curve with anchor points and an embroidery file preview">
+      <defs>
+        <pattern id="hStitch" width="5" height="5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="5" height="5" fill="#FF5B1F"></rect><rect y="3.4" width="5" height="1.6" fill="#D4440B"></rect></pattern>
+        <path id="hArcTop" d="M110 290 A140 140 0 0 1 390 290"></path>
+        <path id="hArcBot" d="M100 290 A150 150 0 0 0 400 290"></path>
+      </defs>
+      <!-- round patch -->
+      <circle cx="250" cy="290" r="190" fill="#111112"></circle>
+      <circle cx="250" cy="290" r="177" fill="none" stroke="#FFF6EA" stroke-width="2" stroke-dasharray="6 5"></circle>
+      <circle cx="250" cy="290" r="168" fill="#FFF6EA"></circle>
+      <circle cx="250" cy="270" r="46" fill="#FF5B1F"></circle>
+      <polygon points="150,352 205,262 235,305 275,240 350,352" fill="#111112"></polygon>
+      <polygon points="205,262 192,285 219,285" fill="#FFF6EA"></polygon>
+      <polygon points="275,240 260,266 290,266" fill="#FFF6EA"></polygon>
+      <line x1="150" y1="362" x2="350" y2="362" stroke="#FF5B1F" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"></line>
+      <text font-family="Bricolage Grotesque, sans-serif" font-size="22" font-weight="700" letter-spacing="5" fill="#111112"><textPath href="#hArcTop" startOffset="50%" text-anchor="middle">TRAIL RIDERS CLUB</textPath></text>
+      <text font-family="Bricolage Grotesque, sans-serif" font-size="17" font-weight="600" letter-spacing="6" fill="#D4440B"><textPath href="#hArcBot" startOffset="50%" text-anchor="middle">EST. 2025</textPath></text>
+      <!-- name patch -->
+      <g transform="rotate(8 455 395)">
+        <rect x="340" y="335" width="230" height="120" rx="24" fill="#FF5B1F" stroke="#111112" stroke-width="7"></rect>
+        <rect x="351" y="346" width="208" height="98" rx="15" fill="none" stroke="#111112" stroke-width="2" stroke-dasharray="5 4"></rect>
+        <text x="455" y="398" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-size="34" font-weight="700" letter-spacing="1" fill="#111112">SHOP CREW</text>
+        <text x="455" y="425" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="600" letter-spacing="5" fill="#111112">NO. 07</text>
+      </g>
+      <!-- vector card -->
+      <rect x="380" y="24" width="196" height="176" rx="22" fill="#fff" stroke="#E7E3DC" stroke-width="1.5"></rect>
+      <line x1="404" y1="168" x2="410" y2="78" stroke="#FF5B1F" stroke-width="1.5"></line>
+      <line x1="548" y1="104" x2="490" y2="60" stroke="#FF5B1F" stroke-width="1.5"></line>
+      <path d="M404 168 C410 78 490 60 548 104" fill="none" stroke="#111112" stroke-width="3.5" stroke-linecap="round"></path>
+      <circle cx="410" cy="78" r="4.5" fill="#FF5B1F"></circle>
+      <circle cx="490" cy="60" r="4.5" fill="#FF5B1F"></circle>
+      <rect x="399" y="163" width="10" height="10" fill="#fff" stroke="#111112" stroke-width="2"></rect>
+      <rect x="543" y="99" width="10" height="10" fill="#fff" stroke="#111112" stroke-width="2"></rect>
+      <text x="400" y="190" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#111112">Vector art</text>
+      <!-- digitizing card -->
+      <rect x="10" y="440" width="214" height="112" rx="22" fill="#fff" stroke="#E7E3DC" stroke-width="1.5"></rect>
+      <rect x="26" y="458" width="74" height="76" rx="14" fill="url(#hStitch)" stroke="#111112" stroke-width="4"></rect>
+      <text x="114" y="482" font-family="Inter, sans-serif" font-size="14" font-weight="600" fill="#111112">Digitized</text>
+      <text x="114" y="501" font-family="Inter, sans-serif" font-size="12" fill="#4A4640">.DST · .PES · .EXP</text>
+      <rect x="114" y="510" width="86" height="22" rx="11" fill="#111112"></rect>
+      <text x="157" y="525" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" font-weight="600" fill="#fff">Stitch-ready</text>
+    </svg>
+  </div>
+</div>
+</div>
+
+<!-- FORMATS -->
+<div style="max-width:1280px;margin:0 auto;padding:64px 40px 8px;display:flex;flex-direction:column;align-items:center;gap:22px">
+  <p style="font-size:14px;color:#5C5750;font-weight:500;text-align:center">Delivered in the formats your machines and printers run</p>
+  <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px">
+    <span style="padding:9px 18px;border-radius:999px;border:1.5px solid #111112;font-weight:600;font-size:14px;letter-spacing:.04em">DST</span>
+    <span style="padding:9px 18px;border-radius:999px;border:1.5px solid #111112;font-weight:600;font-size:14px;letter-spacing:.04em">PES</span>
+    <span style="padding:9px 18px;border-radius:999px;border:1.5px solid #111112;font-weight:600;font-size:14px;letter-spacing:.04em">EXP</span>
+    <span style="padding:9px 18px;border-radius:999px;border:1.5px solid #111112;font-weight:600;font-size:14px;letter-spacing:.04em">JEF</span>
+    <span style="padding:9px 18px;border-radius:999px;border:1.5px solid #111112;font-weight:600;font-size:14px;letter-spacing:.04em">VP3</span>
+    <span style="padding:9px 18px;border-radius:999px;background:#FF5B1F;font-weight:600;font-size:14px;letter-spacing:.04em">AI</span>
+    <span style="padding:9px 18px;border-radius:999px;background:#FF5B1F;font-weight:600;font-size:14px;letter-spacing:.04em">EPS</span>
+    <span style="padding:9px 18px;border-radius:999px;background:#FF5B1F;font-weight:600;font-size:14px;letter-spacing:.04em">SVG</span>
+    <span style="padding:9px 18px;border-radius:999px;background:#FF5B1F;font-weight:600;font-size:14px;letter-spacing:.04em">PDF</span>
+  </div>
+</div>
+
+<!-- STATEMENT -->
+<div style="max-width:1100px;margin:0 auto;padding:96px 40px 104px;display:flex;flex-direction:column;align-items:center;gap:30px;text-align:center">
+  <span class="pill"><i></i>What we do</span>
+  <h2 style="font-size:clamp(30px,4vw,58px);line-height:1.1;letter-spacing:-0.04em">We turn ideas into clean vectors, stitch-ready files, and <span style="color:#B3AEA5">patches that look as good on the jacket as they do on screen.</span></h2>
+</div>
+
+<!-- SERVICES -->
+<div id="services" style="max-width:1400px;margin:0 auto;padding:0 40px 120px">
+  <div style="display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:44px">
+    <div style="display:flex;flex-direction:column;gap:20px;max-width:720px">
+      <span class="pill" style="align-self:flex-start"><i></i>Services</span>
+      <h2 style="font-size:clamp(34px,4.4vw,60px);line-height:1.04">Three crafts. One team that gets the details right.</h2>
+    </div>
+    <p style="max-width:380px;color:#4A4640;font-size:17px;line-height:1.55">From the first vector line to the last stitch, everything is prepared to run cleanly on real machines and real fabric.</p>
+  </div>
+
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(360px,100%),1fr));gap:20px">
+
+    <!-- Digitizing -->
+    <div style="background:#F5F3EF;border-radius:30px;padding:14px;display:flex;flex-direction:column">
+      <div style="background:#fff;border-radius:20px;height:250px;display:flex;align-items:center;justify-content:center">
+        <svg viewBox="0 0 300 200" width="300" height="200" style="max-width:100%" role="img" aria-label="Star shape filled with orange stitch lines">
+          <defs>
+            <pattern id="sStitch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(40)"><rect width="6" height="6" fill="#FF5B1F"></rect><rect y="4" width="6" height="2" fill="#D4440B"></rect></pattern>
+          </defs>
+          <polygon points="150,20 170,72.5 226,75.3 182.3,110.5 197,164.7 150,134 103,164.7 117.7,110.5 74,75.3 130,72.5" fill="url(#sStitch)" stroke="#111112" stroke-width="7" stroke-linejoin="round"></polygon>
+          <polygon points="150,20 170,72.5 226,75.3 182.3,110.5 197,164.7 150,134 103,164.7 117.7,110.5 74,75.3 130,72.5" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="3 4" stroke-linejoin="round"></polygon>
+          <circle cx="150" cy="100" r="5" fill="#111112"></circle>
+          <circle cx="150" cy="100" r="11" fill="none" stroke="#111112" stroke-width="1.5"></circle>
+        </svg>
+      </div>
+      <div style="padding:26px 18px 16px;display:flex;flex-direction:column;gap:14px;flex:1">
+        <span style="font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#111112">01 · Digitizing</span>
+        <h3 style="font-size:30px;line-height:1.08">Embroidery digitizing</h3>
+        <p style="color:#4A4640;line-height:1.55;font-size:16px">We convert your design into embroidery files with vibrant color and fine detail, planned so stitches run smoothly and last.</p>
+        <a class="card-link" href="Contact.dc.html" style="margin-top:auto;padding-top:8px">Request a quote
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Patches -->
+    <div style="background:#FF5B1F;border-radius:30px;padding:14px;display:flex;flex-direction:column">
+      <div style="background:#FF7F4F;border-radius:20px;height:250px;display:flex;align-items:center;justify-content:center">
+        <svg viewBox="0 0 300 200" width="300" height="200" style="max-width:100%" role="img" aria-label="A round patch with a lightning bolt and a rectangular crew patch">
+          <circle cx="112" cy="102" r="80" fill="#111112"></circle>
+          <circle cx="112" cy="102" r="70" fill="none" stroke="#FFF6EA" stroke-width="1.8" stroke-dasharray="5 4"></circle>
+          <circle cx="112" cy="102" r="62" fill="#FFF6EA"></circle>
+          <polygon points="116,52 90,106 108,106 100,152 136,92 116,92 128,52" fill="#FF5B1F" stroke="#111112" stroke-width="4" stroke-linejoin="round"></polygon>
+          <g transform="rotate(-8 225 112)">
+            <rect x="170" y="80" width="112" height="64" rx="14" fill="#FFF6EA" stroke="#111112" stroke-width="5"></rect>
+            <rect x="178" y="88" width="96" height="48" rx="8" fill="none" stroke="#111112" stroke-width="1.6" stroke-dasharray="4 3"></rect>
+            <text x="226" y="121" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-size="22" font-weight="700" letter-spacing="1" fill="#111112">CREW</text>
+          </g>
+        </svg>
+      </div>
+      <div style="padding:26px 18px 16px;display:flex;flex-direction:column;gap:14px;flex:1;color:#111112">
+        <span style="font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase">02 · Patches</span>
+        <h3 style="font-size:30px;line-height:1.08">Custom patches</h3>
+        <p style="line-height:1.55;font-size:16px">Embroidered or PVC patches made to match your vision, from a single crest to a full uniform set.</p>
+        <a class="card-link" href="Contact.dc.html" style="margin-top:auto;padding-top:8px">Request a quote
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- Vector -->
+    <div style="background:#111112;border-radius:30px;padding:14px;display:flex;flex-direction:column">
+      <div style="background:#1D1D20;border-radius:20px;height:250px;display:flex;align-items:center;justify-content:center">
+        <svg viewBox="0 0 300 200" width="300" height="200" style="max-width:100%" role="img" aria-label="A smooth vector shape with anchor points and handles">
+          <line x1="60" y1="130" x2="60" y2="50" stroke="#FF5B1F" stroke-width="1.3"></line>
+          <line x1="220" y1="60" x2="150" y2="30" stroke="#FF5B1F" stroke-width="1.3"></line>
+          <line x1="220" y1="60" x2="270" y2="85" stroke="#FF5B1F" stroke-width="1.3"></line>
+          <line x1="180" y1="170" x2="250" y2="160" stroke="#FF5B1F" stroke-width="1.3"></line>
+          <line x1="180" y1="170" x2="120" y2="178" stroke="#FF5B1F" stroke-width="1.3"></line>
+          <line x1="60" y1="130" x2="60" y2="190" stroke="#FF5B1F" stroke-width="1.3" opacity="0"></line>
+          <path d="M60 130 C60 50 150 30 220 60 C270 85 250 160 180 170 C120 178 60 190 60 130Z" fill="#FF5B1F" fill-opacity=".14" stroke="#fff" stroke-width="2.5" stroke-linejoin="round"></path>
+          <circle cx="60" cy="50" r="4" fill="#FF5B1F"></circle>
+          <circle cx="150" cy="30" r="4" fill="#FF5B1F"></circle>
+          <circle cx="270" cy="85" r="4" fill="#FF5B1F"></circle>
+          <circle cx="250" cy="160" r="4" fill="#FF5B1F"></circle>
+          <circle cx="120" cy="178" r="4" fill="#FF5B1F"></circle>
+          <rect x="54" y="124" width="12" height="12" fill="#111112" stroke="#fff" stroke-width="2"></rect>
+          <rect x="214" y="54" width="12" height="12" fill="#111112" stroke="#fff" stroke-width="2"></rect>
+          <rect x="174" y="164" width="12" height="12" fill="#111112" stroke="#fff" stroke-width="2"></rect>
+        </svg>
+      </div>
+      <div style="padding:26px 18px 16px;display:flex;flex-direction:column;gap:14px;flex:1;color:#fff">
+        <span style="font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#FF8A5C">03 · Vectors</span>
+        <h3 style="font-size:30px;line-height:1.08">Vector artwork</h3>
+        <p style="color:#C9C4BB;line-height:1.55;font-size:16px">Clean, scalable artwork redrawn from your logo or sketch, ready for print, signage, apparel and digital use.</p>
+        <a class="card-link" href="Contact.dc.html" style="margin-top:auto;padding-top:8px;color:#FF8A5C">Request a quote
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+        </a>
+      </div>
+    </div>
+
+    <!-- band -->
+    <div style="grid-column:1/-1;border-radius:30px;border:1.5px solid #E7E3DC;padding:32px 40px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px">
+      <div style="display:flex;align-items:center;gap:20px">
+        <span style="width:56px;height:56px;border-radius:50%;background:#FFE3D6;display:flex;align-items:center;justify-content:center;flex:none">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#D4440B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12.5l5 5L20 6.5"></path></svg>
+        </span>
+        <div style="display:flex;flex-direction:column;gap:6px">
+          <h3 style="font-size:24px">Not happy with a result? We fix it.</h3>
+          <p style="color:#4A4640;font-size:16px">Tell us what's off and we'll correct or adjust it until it matches what you pictured.</p>
+        </div>
+      </div>
+      <a class="btn btn-k" href="Contact.dc.html">Book a consultation</a>
+    </div>
+  </div>
+</div>
+
+<!-- PROCESS -->
+<div id="process" style="max-width:1400px;margin:0 auto;padding:0 40px 130px">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:24px 60px;align-items:start;margin-bottom:56px">
+    <span class="pill" style="justify-self:start;align-self:start"><i></i>How it works</span>
+    <h2 style="font-size:clamp(34px,4.4vw,60px);line-height:1.04">From your file to finished thread in four simple steps.</h2>
+  </div>
+  <div style="display:flex;justify-content:space-between;font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5C5750;background:#F5F3EF;padding:9px 14px;border-radius:6px">
+    <span>Order</span><span>Delivery</span>
+  </div>
+  <div>
+    <sc-for list="{{ steps }}" as="s" hint-placeholder-count="4">
+      <div style="border-bottom:1.5px solid #E7E3DC">
+        <button class="acc-btn" onClick="{{ s.toggle }}" aria-expanded="{{ s.open }}">
+          <span style="font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:22px;font-weight:700;color:#D4440B;width:44px">{{ s.n }}</span>
+          <span class="acc-t" style="font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:clamp(24px,2.6vw,36px);font-weight:600;letter-spacing:-0.03em">{{ s.t }}</span>
+          <span style="margin-left:auto;width:44px;height:44px;border-radius:50%;border:1.5px solid #111112;display:flex;align-items:center;justify-content:center;font-size:24px;line-height:1;flex:none">{{ s.sign }}</span>
+        </button>
+        <sc-if value="{{ s.open }}" hint-placeholder-val="{{ false }}">
+          <div style="display:flex;flex-wrap:wrap;gap:20px 48px;align-items:center;padding:0 0 34px 66px">
+            <p style="max-width:560px;font-size:18px;line-height:1.6;color:#4A4640;flex:1 1 320px">{{ s.b }}</p>
+            <span style="flex:none;padding:10px 18px;border-radius:999px;background:#FFE3D6;font-weight:600;font-size:14px">{{ s.tag }}</span>
+          </div>
+        </sc-if>
+      </div>
+    </sc-for>
+  </div>
+</div>
+
+<!-- WHO WE SERVE (dark) -->
+<div id="who" style="padding:0 20px">
+<div style="position:relative;max-width:1400px;margin:0 auto;border-radius:40px;background:#111112;color:#fff;padding:80px 64px;overflow:hidden">
+  <div style="position:absolute;inset:14px;border:1.5px dashed #3A3A3E;border-radius:28px;pointer-events:none"></div>
+  <div style="position:relative;display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:56px">
+    <h2 style="font-size:clamp(36px,4.8vw,68px);line-height:1.02;max-width:760px">Made for teams, brands and makers.</h2>
+    <p style="max-width:400px;color:#C9C4BB;font-size:17px;line-height:1.55">Whatever you're putting thread or ink on, we prepare the artwork so it runs right the first time.</p>
+  </div>
+  <div style="position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:18px">
+    <div style="border:1.5px solid #34343A;border-radius:26px;padding:28px;display:flex;flex-direction:column;gap:46px;min-height:260px">
+      <span style="font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:18px;font-weight:700;color:#FF5B1F">01</span>
+      <div style="display:flex;flex-direction:column;gap:10px;margin-top:auto"><h3 style="font-size:26px;line-height:1.1">Teams &amp; clubs</h3><p style="color:#C9C4BB;line-height:1.55;font-size:15px">Crests, badges and club patches in your exact colors.</p></div>
+    </div>
+    <div style="border:1.5px solid #34343A;border-radius:26px;padding:28px;display:flex;flex-direction:column;gap:46px;min-height:260px">
+      <span style="font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:18px;font-weight:700;color:#FF5B1F">02</span>
+      <div style="display:flex;flex-direction:column;gap:10px;margin-top:auto"><h3 style="font-size:26px;line-height:1.1">Brands &amp; merch</h3><p style="color:#C9C4BB;line-height:1.55;font-size:15px">Logos digitized cleanly for caps, tees, hoodies and totes.</p></div>
+    </div>
+    <div style="border:1.5px solid #34343A;border-radius:26px;padding:28px;display:flex;flex-direction:column;gap:46px;min-height:260px">
+      <span style="font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:18px;font-weight:700;color:#FF5B1F">03</span>
+      <div style="display:flex;flex-direction:column;gap:10px;margin-top:auto"><h3 style="font-size:26px;line-height:1.1">Uniforms &amp; workwear</h3><p style="color:#C9C4BB;line-height:1.55;font-size:15px">One consistent left-chest logo across every garment in the order.</p></div>
+    </div>
+    <div style="background:#FF5B1F;border-radius:26px;padding:28px;display:flex;flex-direction:column;gap:46px;min-height:260px;color:#111112">
+      <span style="font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:18px;font-weight:700">04</span>
+      <div style="display:flex;flex-direction:column;gap:10px;margin-top:auto"><h3 style="font-size:26px;line-height:1.1">Print &amp; digital</h3><p style="line-height:1.55;font-size:15px">Scalable vector art for signage, packaging and the web.</p></div>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- PROOF -->
+<div style="max-width:1400px;margin:0 auto;padding:130px 40px 0">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:24px 60px;align-items:end;margin-bottom:56px">
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <span class="pill" style="align-self:flex-start"><i></i>Trusted work</span>
+      <h2 style="font-size:clamp(34px,4.4vw,60px);line-height:1.04">Proof the thread holds.</h2>
+    </div>
+    <p style="max-width:440px;color:#4A4640;font-size:17px;line-height:1.55">Replace the bracketed placeholders below with your real numbers and a client quote.</p>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:28px;margin-bottom:48px">
+    <div style="border-top:2px solid #111112;padding-top:20px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:64px;font-weight:600;letter-spacing:-0.05em;line-height:1">[00k+]</span><span style="color:#4A4640;font-size:15px">Projects completed</span></div>
+    <div style="border-top:2px solid #111112;padding-top:20px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:64px;font-weight:600;letter-spacing:-0.05em;line-height:1">[000+]</span><span style="color:#4A4640;font-size:15px">Clients worldwide</span></div>
+    <div style="border-top:2px solid #111112;padding-top:20px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:64px;font-weight:600;letter-spacing:-0.05em;line-height:1;color:#FF5B1F">[0.0]</span><span style="color:#4A4640;font-size:15px">Average client rating</span></div>
+    <div style="border-top:2px solid #111112;padding-top:20px;display:flex;flex-direction:column;gap:8px"><span style="font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:64px;font-weight:600;letter-spacing:-0.05em;line-height:1">[00h]</span><span style="color:#4A4640;font-size:15px">Typical turnaround</span></div>
+  </div>
+  <div style="background:#FF5B1F;border-radius:36px;padding:56px 64px;display:flex;flex-wrap:wrap;gap:32px 64px;align-items:center;justify-content:space-between;color:#111112">
+    <div style="flex:1 1 480px;display:flex;flex-direction:column;gap:28px">
+      <svg width="44" height="34" viewBox="0 0 44 34" fill="#111112" aria-hidden="true"><path d="M0 34V19C0 8 5 1.5 15 0l2 5.5C12 7 10 10 10 14h8v20H0zm25 0V19C25 8 30 1.5 40 0l2 5.5C37 7 35 10 35 14h8v20H25z"></path></svg>
+      <p style="font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:clamp(26px,3vw,40px);font-weight:600;letter-spacing:-0.03em;line-height:1.15">[Client quote goes here: one or two lines about stitch quality and turnaround.]</p>
+      <p style="font-size:16px;font-weight:600">[Client name], [Business name]</p>
+    </div>
+    <a class="btn btn-k" href="Contact.dc.html">Start your project</a>
+  </div>
+</div>
+
+<!-- FAQ -->
+<div id="faq" style="max-width:1400px;margin:0 auto;padding:130px 40px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:48px 80px;align-items:start">
+  <div style="display:flex;flex-direction:column;gap:24px">
+    <span class="pill" style="align-self:flex-start"><i></i>FAQ</span>
+    <h2 style="font-size:clamp(34px,4.4vw,60px);line-height:1.04">Questions, answered.</h2>
+    <p style="color:#4A4640;font-size:17px;line-height:1.55;max-width:380px">Can't find what you need? Tell us about your project and we'll reply with a clear answer and quote.</p>
+    <a class="btn btn-k" href="Contact.dc.html" style="align-self:flex-start">Talk to us</a>
+  </div>
+  <div style="border-top:1.5px solid #E7E3DC">
+    <sc-for list="{{ faqs }}" as="f" hint-placeholder-count="5">
+      <div style="border-bottom:1.5px solid #E7E3DC">
+        <button class="acc-btn" onClick="{{ f.toggle }}" aria-expanded="{{ f.open }}" style="padding:24px 0">
+          <span class="acc-t" style="font-family:'Bricolage Grotesque',system-ui,sans-serif;font-size:clamp(20px,2vw,26px);font-weight:600;letter-spacing:-0.025em">{{ f.q }}</span>
+          <span style="margin-left:auto;width:40px;height:40px;border-radius:50%;background:#F5F3EF;display:flex;align-items:center;justify-content:center;font-size:22px;line-height:1;flex:none">{{ f.sign }}</span>
+        </button>
+        <sc-if value="{{ f.open }}" hint-placeholder-val="{{ false }}">
+          <p style="padding:0 60px 28px 0;font-size:17px;line-height:1.6;color:#4A4640">{{ f.a }}</p>
+        </sc-if>
+      </div>
+    </sc-for>
+  </div>
+</div>
+
+<!-- CTA -->
+<div id="quote" style="padding:130px 20px 0">
+<div style="position:relative;max-width:1400px;margin:0 auto;border-radius:40px;background:#111112;color:#fff;padding:96px 40px;text-align:center;overflow:hidden">
+  <div style="position:absolute;inset:16px;border:2px dashed #FF5B1F;border-radius:26px;opacity:.7;pointer-events:none"></div>
+  <div style="position:relative;max-width:820px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:28px">
+    <h2 style="font-size:clamp(38px,5.4vw,76px);line-height:1;letter-spacing:-0.045em">Ready to see your artwork in <span style="color:#FF5B1F">thread</span>?</h2>
+    <p style="font-size:18px;line-height:1.55;color:#C9C4BB;max-width:560px">Send us your logo, sketch or idea. We'll come back with a free quote and a clear plan.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:14px;justify-content:center">
+      <a class="btn btn-o" href="Contact.dc.html">Get a free quote
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+      </a>
+      <a class="btn" href="Contact.dc.html" style="background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #fff">Book a consultation</a>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- FOOTER -->
+<div style="max-width:1400px;margin:0 auto;padding:88px 40px 0">
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:48px">
+    <div style="display:flex;flex-direction:column;gap:20px;max-width:340px">
+      <a href="#top" style="display:flex;align-items:center;gap:10px;text-decoration:none;color:#111112">
+        <span style="width:36px;height:36px;border-radius:11px;background:#FF5B1F;display:flex;align-items:center;justify-content:center">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 18 L20 6" stroke="#111112" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="3.2 4.2"></path><circle cx="19" cy="7" r="2.2" fill="#111112"></circle></svg>
+        </span>
+        <span style="font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:700;font-size:23px;letter-spacing:-0.04em">StitchOps</span>
+      </a>
+      <p style="color:#4A4640;line-height:1.55;font-size:16px">Vector art, custom patches and embroidery digitizing for teams, brands and makers.</p>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:48px 80px">
+      <div style="display:flex;flex-direction:column;gap:14px"><span style="font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5C5750">Services</span><a class="flink" href="#services">Embroidery digitizing</a><a class="flink" href="#services">Vector artwork</a><a class="flink" href="#services">Custom patches</a></div>
+      <div style="display:flex;flex-direction:column;gap:14px"><span style="font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5C5750">Company</span><a class="flink" href="#process">How it works</a><a class="flink" href="#who">Who we serve</a><a class="flink" href="#faq">FAQ</a><a class="flink" href="About.dc.html">About us</a><a class="flink" href="Contact.dc.html">Contact</a></div>
+      <div style="display:flex;flex-direction:column;gap:14px"><span style="font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#5C5750">Legal</span><a class="flink" href="#top">Privacy policy</a><a class="flink" href="#top">Terms of service</a><a class="flink" href="#top">Cookie policy</a></div>
+    </div>
+  </div>
+  <div aria-hidden="true" style="margin-top:56px;font-family:'Bricolage Grotesque',system-ui,sans-serif;font-weight:700;font-size:clamp(84px,18vw,280px);line-height:.8;letter-spacing:-0.06em;color:#F1EEE9;text-align:center;white-space:nowrap;overflow:hidden;padding-bottom:12px">StitchOps<span style="color:#FFD2BF">.</span></div>
+  <div style="display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:20px 0 32px;font-size:13px;color:#5C5750;border-top:1.5px solid #E7E3DC">
+    <span>© 2026 StitchOps. All rights reserved.</span>
+    <span>Vector art · Custom patches · Embroidery digitizing</span>
+  </div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":6700}}'>
+class Component extends DCLogic {
+  renderVals() {
+    const st = this.state || {};
+    const proc = st.proc === undefined ? 1 : st.proc;
+    const faq = st.faq === undefined ? 0 : st.faq;
+    const steps = [
+      { n: '01', t: 'Send your artwork', b: 'Share a logo, sketch, photo or low-resolution image in any format. Tell us the size, the garment or product, and where it will be used.', tag: 'Any file or sketch' },
+      { n: '02', t: 'Get your quote and proof', b: 'We confirm size, colors and file format, send a clear quote, and share a proof for your approval before production starts.', tag: 'Free quote' },
+      { n: '03', t: 'We make it', b: 'Our team redraws the vector art, digitizes the stitches or produces your patches, checking the details at every step.', tag: 'Made to your art' },
+      { n: '04', t: 'Receive and refine', b: 'Get production-ready files or finished patches. If something is not right, tell us and we will fix or adjust it.', tag: 'Revisions included' }
+    ].map((s, i) => ({ ...s, open: i === proc, sign: i === proc ? '−' : '+', toggle: () => this.setState({ proc: i === proc ? -1 : i }) }));
+    const faqs = [
+      { q: 'What services do you offer?', a: 'Embroidery digitizing, vector artwork and custom patches (embroidered or PVC), all made to your artwork.' },
+      { q: 'Can I talk to someone before I order?', a: 'Yes. Book a consultation, describe your idea and get design advice before anything is made.' },
+      { q: 'How long does it take?', a: 'It depends on the type and complexity of the project. Send your artwork and we will give you an estimate. [Add your standard turnaround.]' },
+      { q: 'What if I am not happy with the result?', a: 'Tell us what is off and we will fix it or adjust it.' },
+      { q: 'How do I pay?', a: 'We accept major credit and debit cards and online payments. [Confirm your payment methods.]' }
+    ].map((f, i) => ({ ...f, open: i === faq, sign: i === faq ? '−' : '+', toggle: () => this.setState({ faq: i === faq ? -1 : i }) }));
+    return { steps, faqs };
+  }
+}
+</script>
+</body>
+</html>
